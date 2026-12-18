@@ -32,12 +32,17 @@ I support data-driven decision-making for a large FMCG organization with an exte
 - 📉 Design interactive dashboards to monitor KPIs, sales performance, inventory and operational metrics
 - 🤝 Turn operational challenges into data-driven solutions and present findings to stakeholders in executive-ready decks
 
-## ⭐Featured Experience
+## ⭐ Featured Projects
 
-### Data Analyst, Leading FMCG Company (Nigeria) | _2026 — Present_
-Supporting business decision-making through sales, inventory, customer, and operational analytics.
 
----
+
+
+
+
+
+
+
+
 
 ### Data Visualization Associate Intern
 **Excelerate** | *2026*
