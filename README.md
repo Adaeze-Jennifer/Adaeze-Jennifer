@@ -22,13 +22,9 @@ I’m particularly interested in **data storytelling, business intelligence, and
 Outside of data, I enjoy reading, exploring new ideas, and discovering how different industries use data to drive impact.
 
 ## 💼 Current Role
-### **Data Analyst** 
-**Leading FMCG Company (Nigeria)** | *2026 — Present*
-
+### Data Analyst, Leading FMCG Company (Nigeria) | _2026 — Present_
 I support data-driven decision-making for a large FMCG organization with an extensive product portfolio and wide branch network.
-
 ### Key Responsibilities
-
 - 📊 Analyze sales performance to identify trends, growth opportunities, and revenue drivers
 - 💰 Run profitability analysis across products and categories
 - 📦 Evaluate product performance and inventory movement across all branches to improve stock management
@@ -36,13 +32,9 @@ I support data-driven decision-making for a large FMCG organization with an exte
 - 📉 Design interactive dashboards to monitor KPIs, sales performance, inventory and operational metrics
 - 🤝 Turn operational challenges into data-driven solutions and present findings to stakeholders in executive-ready decks
 
-My work enables business leaders to make informed decisions by transforming complex datasets into meaningful insights and actionable recommendations.
-
 ## ⭐Featured Experience
 
-### Data Analyst
-**Leading FMCG Company (Nigeria)** | *2026 — Present*
-
+### Data Analyst, Leading FMCG Company (Nigeria) | _2026 — Present_
 Supporting business decision-making through sales, inventory, customer, and operational analytics.
 
 ---
