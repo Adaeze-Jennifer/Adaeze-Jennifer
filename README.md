@@ -30,8 +30,9 @@ I support data-driven decision-making for a large FMCG organization with an exte
 - 📦 Evaluate product performance and inventory movement across all branches to improve stock management
 - 📉 Design interactive dashboards to monitor KPIs, sales performance, inventory and operational metrics
 - ⏳ Track product expiry and recommend moving slow-moving stock to fast-selling branches
-- 📈 Consolidate multi-branch sales and inventory data in Power Query and build Power BI dashboards for stakeholders
 - 🤝 Present findings in executive-ready PowerPoint decks and handle ad-hoc stakeholder requests
+- 📈 Consolidate multi-branch sales and inventory data in Power Query and build Power BI dashboards for stakeholders
+
 
 ## ⭐ Featured Projects
 
@@ -57,14 +58,14 @@ Led a global 15-member sub-team and built Power BI dashboards on 7,151 internati
 #### Project Scribe, Data Visualization Associate, Excelerate | 2026 
 Used Microsoft SQL Server, PostgreSQL, and Power BI to analyze international student eligibility and compliance data, building dashboards and reports for decision-making.
 
-### Business Operations Intern, Emmytex Investment Nig. Ltd | 2025 
+#### Business Operations Intern, Emmytex Investment Nig. Ltd | 2025 
 Analyzed sales, distribution, and supply chain data, driving 18% revenue growth, 12% logistics cost savings, 14% faster deliveries, and 9% lower procurement costs.
 
 ## 🌱 Currently Learning 
 - AI Automation
 - Advanced SQL for analysis and optimization
 - Dashboard design and data storytelling best practices
-- Machine learning fundamentals with Python
+- Demand and Predictive Forecasting with Python
   
 ## 🛠️ Core Skills & Technologies  
 #### 📊 Data Analysis & Visualization  
