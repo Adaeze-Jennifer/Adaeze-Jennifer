@@ -111,4 +111,4 @@ Analyzed sales, distribution, and supply chain data, driving 18% revenue growth,
 - VS Code
 - Microsoft SQL Server
 
-📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/adaezeonuigbo) or email me [Email](mailto:adaezeonuigbo15@gmail.com)
+📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/adaezeonuigbo) or email me at [Email](mailto:adaezeonuigbo15@gmail.com)
