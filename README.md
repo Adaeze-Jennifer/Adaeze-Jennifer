@@ -34,6 +34,18 @@ I support data-driven decision-making for a large FMCG organization with an exte
 
 ## ⭐ Featured Projects
 
+| Project | Tools | What it covers |
+| :--- | :--- | :--- |
+| [**Bank Customer Churn Dashboard**](https://github.com/Adaeze-Jennifer/bank-customer-churn-dashboard) | `Excel` | Interactive churn dashboard with PivotCharts and slicers |
+| [**Pharmaceutical Sales Analysis**](https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis) | `Excel` | Sales performance and product trends |
+| [**Customer Segmentation & Behavioral Analysis**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis) | `Power BI` | Customer segments and buying behavior |
+| [**Telecom Customer Churn Dashboard**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard) | 'Power BI' |  Customer attrition drivers, DAX risk scoring, and retention insights |
+| [**Retail Sales Analysis**](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis) | `SQL` | Revenue and sales analysis with queries |
+| **NYC Green Taxi Analytics** | `SQL Server` | Trip analytics, 2017–2020 |
+| [**Amazon Sales Performance Analysis**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis) | `Python` | Exploratory data analysis and visualization |
+
+
+
 
 
 
