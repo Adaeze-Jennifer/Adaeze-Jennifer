@@ -36,52 +36,36 @@ I support data-driven decision-making for a large FMCG organization with an exte
 
 | Project | Tools | What it covers |
 | :--- | :--- | :--- |
+| [**Amazon Sales Performance Analysis**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis) | `Python` | Exploratory data analysis and visualization |
 | [**Bank Customer Churn Dashboard**](https://github.com/Adaeze-Jennifer/bank-customer-churn-dashboard) | `Excel` | Interactive churn dashboard with PivotCharts and slicers |
 | [**Pharmaceutical Sales Analysis**](https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis) | `Excel` | Sales performance and product trends |
 | [**Customer Segmentation & Behavioral Analysis**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis) | `Power BI` | Customer segments and buying behavior |
 | [**Telecom Customer Churn Dashboard**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard) | 'Power BI' |  Customer attrition drivers, DAX risk scoring, and retention insights |
 | [**Retail Sales Analysis**](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis) | `SQL` | Revenue and sales analysis with queries |
-| **NYC Green Taxi Analytics** | `SQL Server` | Trip analytics, 2017–2020 |
-| [**Amazon Sales Performance Analysis**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis) | `Python` | Exploratory data analysis and visualization |
+| [**NYC Green Taxi Analytics**](https://github.com/Adaeze-Jennifer/nyc-green-taxi-analytics-etl) | `SQL Server` | Trip analytics, 2017–2020 |
 
+## 🏆 Recognition
+- 🥇 **Technovation World Pitch Gold Medalist (2018)**: ranked 1st among 19,000+ applicants globally for FD-Detector, an app for detecting counterfeit drugs
+- 🌍 **FAO UN International Girls in ICT Day 2026 E-Mentorship Programme:** one of 2,200 mentees selected from 121,200+ registrations
+- 🎓 **Excelerate Star Performer** for both data visualization internships
 
-
-
-
-
-
-
-
-
-
-
-
+## 💼 Experience
 ### Data Visualization Associate Intern
 **Excelerate** | *2026*
-
 Completed a data analytics internship through **Excelerate,** affiliated with **Saint Louis University (SLU)**. Worked with Microsoft SQL Server, PostgreSQL, and Power BI to analyze international student eligibility and compliance data, developing dashboards and analytical reports to support data-driven decision-making. 
-
----
 
 ### Data Visualization Trainee Intern
 **Excelerate** | *2026*
 
 Completed a data analytics internship through **Excelerate,** affiliated with **Saint Louis University (SLU)**. Conducted Exploratoy Data Analysis (EDA), data cleaning, and dashboard development using Power BI, Power Query and Excel to analyze international student recruitment and admissions data.
       
-## 🔭 What I'm Currently Working On 
-
-- **Sales & Revenue Analytics:** Analyzing transactional data to identify growth opportunities, revenue drivers, and business peformance trends
-- **Power BI Dashboard Projects:** Designing interactive dashboards focused on business KPIs and user experience
-- **Portfolio Optimization:** Refining existing projects and documenting insights more effectively
-
 ## 🌱 Currently Learning 
-
-- Advanced SQL for data analysis and optimization
-- Data storytelling & dashboard design best practices
-- Machine learning Fundamentals with Python
+- AI Automation
+- Advanced SQL for analysis and optimization
+- Dashboard design and data storytelling best practices
+- Machine learning fundamentals with Python
   
 ## 🛠️ Core Skills & Technologies  
-
 #### 📊 Data Analysis & Visualization  
 <p>
   <img src="https://img.shields.io/badge/SQL-Intermediate-4479A1?style=flat&logo=mysql&logoColor=white" />
