@@ -13,9 +13,9 @@
 </p>
 
 ## 🚀 About Me 
-I’m a data analyst with a background in Economics, focused on turning complex datasets into clear, actionable insights that support business decision-making.
+I’m a data analyst with a background in Economics, focused on turning complex datasets into clear, actionable insights that support business decisions.
 
-I’ve worked on projects across retail, pharmaceutical, and e-commerce domains — analyzing sales performance, customer behavior, and revenue trends using tools like **SQL, Excel, Power BI, and Python.**
+I’ve worked on projects across retail, pharmaceutical, banking, and e-commerce, analyzing sales performance, customer behavior, and revenue trends with **SQL, Excel, Power BI, and Python.**
 
 My approach goes beyond just analysis. I build dashboards that are intuitive and decision-focused, automate repetitive workflows, and uncover patterns that help businesses optimize performance and plan ahead.
 
@@ -27,18 +27,16 @@ Outside of data, I enjoy reading, exploring new ideas, and discovering how diffe
 ### **Data Analyst** 
 **Leading FMCG Company (Nigeria)** | *2026 — Present*
 
-I support data-driven decision-making for a large FMCG organization with an extensive product portfolio and operations across multiple locations, transforming business data into actionable insights that improve performance and support strategic planning.
+I support data-driven decision-making for a large FMCG organization with an extensive product portfolio and wide branch network.
 
 ### Key Responsibilities
 
 - 📊 Analyze sales performance to identify trends, growth opportunities, and revenue drivers
-- 💰 Perform profitability analysis across products and business categories to support strategic decisions
+- 💰 Run profitability analysis across products and categories
 - 📦 Evaluate product performance and inventory movement across all branches to improve stock management
-- 👥 Analyze customer purchasing behavior to uncover buying patterns, market trends, and business opportunities
 - 📈 Develop demand forecasting models to support timely inventory replenishmment and reduce stock-out risks
-- 📉 Design interactive Power BI dashboards to monitor KPIs, sales performance, inventory and operational metrics
-- 📹 Develop executive-ready PowerPoint presentations that translates analytical findings into clear, actionable insights for stakeholders
-- 🤝 Collaborate with business teams to translate operational challenges into data-driven solutions
+- 📉 Design interactive dashboards to monitor KPIs, sales performance, inventory and operational metrics
+- 🤝 Turn operational challenges into data-driven solutions and present findings to stakeholders in executive-ready decks
 
 My work enables business leaders to make informed decisions by transforming complex datasets into meaningful insights and actionable recommendations.
 
