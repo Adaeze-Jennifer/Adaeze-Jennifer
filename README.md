@@ -40,8 +40,8 @@ I support data-driven decision-making for a large FMCG organization with an exte
 | [**Bank Customer Churn Dashboard**](https://github.com/Adaeze-Jennifer/bank-customer-churn-dashboard) | `Excel` | Interactive churn dashboard with PivotCharts and slicers |
 | [**Pharmaceutical Sales Analysis**](https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis) | `Excel` | Sales performance and product trends |
 | [**Customer Segmentation & Behavioral Analysis**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis) | `Power BI` | Customer segments and buying behavior |
-| [**Telecom Customer Churn Dashboard**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard) | 'Power BI' |  Customer attrition drivers, DAX risk scoring, and retention insights |
-| [**Retail Sales Analysis**](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis) | `SQL` | Revenue and sales analysis with queries |
+| [**Telecom Customer Churn Dashboard**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard) | `Power BI` |  Customer attrition drivers, DAX risk scoring, and retention insights |
+| [**Retail Sales Analysis**](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis) | `SQL Server` | Revenue and sales analysis with queries |
 | [**NYC Green Taxi Analytics**](https://github.com/Adaeze-Jennifer/nyc-green-taxi-analytics-etl) | `SQL Server` | Trip analytics, 2017–2020 |
 
 ## 🏆 Recognition
@@ -98,7 +98,6 @@ Completed a data analytics internship through **Excelerate,** affiliated with **
 </p>
 
 - KPI Development
-- Statistical Analysis  
 - Predictive Analytics and Forecasting
 - Sales and Revenue Analytics
 - Customer Analytics
