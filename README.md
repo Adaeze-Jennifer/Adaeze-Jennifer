@@ -15,9 +15,7 @@
 ## 🚀 About Me 
 I’m a data analyst with a background in Economics, focused on turning complex datasets into clear, actionable insights that support business decisions.
 
-I’ve worked on projects across retail, pharmaceutical, banking, and e-commerce, analyzing sales performance, customer behavior, and revenue trends with **SQL, Excel, Power BI, and Python.**
-
-My approach goes beyond just analysis. I build dashboards that are intuitive and decision-focused, automate repetitive workflows, and uncover patterns that help businesses optimize performance and plan ahead.
+I’ve worked on projects across retail, pharmaceutical, banking, and e-commerce, analyzing sales performance, customer behavior, and revenue trends with **SQL, Excel, Power BI, and Python.** My approach goes beyond just analysis. I build dashboards that are intuitive and decision-focused, automate repetitive workflows, and uncover patterns that help businesses optimize performance and plan ahead.
 
 I’m particularly interested in **data storytelling, business intelligence, and solving real-world problems** with data.
 
