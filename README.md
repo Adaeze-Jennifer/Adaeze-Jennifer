@@ -28,9 +28,10 @@ I support data-driven decision-making for a large FMCG organization with an exte
 - 📊 Analyze sales performance to identify trends, growth opportunities, and revenue drivers
 - 💰 Run profitability analysis across products and categories
 - 📦 Evaluate product performance and inventory movement across all branches to improve stock management
-- 📈 Develop demand forecasting models to support timely inventory replenishmment and reduce stock-out risks
 - 📉 Design interactive dashboards to monitor KPIs, sales performance, inventory and operational metrics
-- 🤝 Turn operational challenges into data-driven solutions and present findings to stakeholders in executive-ready decks
+- ⏳ Track product expiry and recommend moving slow-moving stock to fast-selling branches
+- 📈 Consolidate multi-branch sales and inventory data in Power Query and build Power BI dashboards for stakeholders
+- 🤝 Present findings in executive-ready PowerPoint decks and handle ad-hoc stakeholder requests
 
 ## ⭐ Featured Projects
 
@@ -50,15 +51,15 @@ I support data-driven decision-making for a large FMCG organization with an exte
 - 🎓 **Excelerate Star Performer** for both data visualization internships
 
 ## 💼 Experience
-### Data Visualization Associate Intern
-**Excelerate** | *2026*
-Completed a data analytics internship through **Excelerate,** affiliated with **Saint Louis University (SLU)**. Worked with Microsoft SQL Server, PostgreSQL, and Power BI to analyze international student eligibility and compliance data, developing dashboards and analytical reports to support data-driven decision-making. 
+#### Team Lead, Data Visualization Trainee, Excelerate | 2026 
+Led a global 15-member sub-team and built Power BI dashboards on 7,151 international admissions records across 95 countries, with EDA and data cleaning in Power Query and Excel.
 
-### Data Visualization Trainee Intern
-**Excelerate** | *2026*
+#### Project Scribe, Data Visualization Associate, Excelerate | 2026 
+Used Microsoft SQL Server, PostgreSQL, and Power BI to analyze international student eligibility and compliance data, building dashboards and reports for decision-making.
 
-Completed a data analytics internship through **Excelerate,** affiliated with **Saint Louis University (SLU)**. Conducted Exploratoy Data Analysis (EDA), data cleaning, and dashboard development using Power BI, Power Query and Excel to analyze international student recruitment and admissions data.
-      
+### Business Operations Intern, Emmytex Investment Nig. Ltd | 2025 
+Analyzed sales, distribution, and supply chain data, driving 18% revenue growth, 12% logistics cost savings, 14% faster deliveries, and 9% lower procurement costs.
+
 ## 🌱 Currently Learning 
 - AI Automation
 - Advanced SQL for analysis and optimization
@@ -109,3 +110,5 @@ Completed a data analytics internship through **Excelerate,** affiliated with **
 - Jupyter Notebook
 - VS Code
 - Microsoft SQL Server
+
+📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/adaezeonuigbo) or email me [Email](mailto:adaezeonuigbo15@gmail.com)
